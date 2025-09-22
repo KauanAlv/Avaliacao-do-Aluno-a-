@@ -42,9 +42,11 @@ public class AvaliatorioDoAluno {
         mediaFinal = media / 4;
 
         if (mediaFinal >= 5){
-            situacao = "aprovado";
-        }else {
-            situacao = "reprovado";
+            situacao = "aprovação";
+        } else if (mediaFinal < 3.0) {
+            situacao = "reprovação";
+        } else {
+            situacao = "recuperação";
         }
 
     exibirResultados();
@@ -61,7 +63,7 @@ public class AvaliatorioDoAluno {
         System.out.println("Quarta nota: " + nota4);
         System.out.println("*******************************");
         System.out.println("Média do aluno(a): " + mediaDecimal);
-        System.out.println("O(a) aluno(a) " + nome + " está " + situacao + "(a)");
+        System.out.println("O(a) aluno(a) " + nome + " está em " + situacao + "(a)");
 
     }
 }
